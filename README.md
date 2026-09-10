@@ -1,48 +1,40 @@
 <div align="center">
 
-# Hema Kumari
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=180&section=header&text=HEMA%20KUMARI&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Developer%20in%20Progress%20%7C%20AI%20%26%20Cybersecurity&descAlignY=60&descSize=16"/>
 
-### Student • Developer in Progress • AI & Cybersecurity Explorer
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Hema+%F0%9F%91%8B;Learning+Python+%F0%9F%90%8D;Building+with+HTML+%26+CSS+%F0%9F%8C%90;Exploring+AI+%F0%9F%A4%96;Exploring+Cybersecurity+%F0%9F%94%90;Turning+ideas+into+projects+%F0%9F%9A%80"/>
 
-<img src="https://komarev.com/ghpvc/?username=Hematrix-Dev&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" />
+<br>
 
-<br><br>
-
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
-</a>
-&nbsp;
-<a href="https://www.instagram.com/its_hema.kumari8/">
-<img src="https://img.shields.io/badge/Instagram-its__hema.kumari8-E4405F?style=flat-square&logo=instagram&logoColor=white">
-</a>
-&nbsp;
-<a href="https://cyberroot-dev.github.io/My-portfolio-/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=flat-square&logo=googlechrome&logoColor=white">
-</a>
+<img src="https://komarev.com/ghpvc/?username=Hematrix-Dev&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-## 🖥️ whoami
+<div align="center">
+
+## `~/whoami`
+
+</div>
 
 ```text
-> Initializing Hema...
+┌──(hema㉿github)-[~]
+└─$ cat about_me.txt
 
 Name        : Hema Kumari
-Role        : Student
-Status      : Developer in Progress
+Role        : Student & Developer in Progress
 Focus       : AI × Cybersecurity
 Learning    : Python
 Building    : Web & AI Projects
+Tools       : VS Code • GitHub • AI Tools
 
-> Learning. Building. Experimenting.
+Mindset     : Learn → Build → Experiment → Improve
 
-My Tech World
+⚡ TECH UNIVERSE
 �
 
-🌐
-WEB
+🌐 WEB
 HTML
 CSS
 Basic JavaScript
@@ -50,86 +42,154 @@ Basic JavaScript
 
 �
 
-🐍
-PYTHON
-Currently
-Learning & Practicing
+🐍 CODE
+Python
+Learning
 �
 
 �
 
-🤖
-AI
+🤖 AI
 AI Tools
 AI-assisted Development
 �
 
 �
 
-🔐
-CYBER
+🔐 CYBER
 Cybersecurity
-Currently Exploring
+Exploring
 �
 
-🛠️ Tools I Use
+�
+
+🧩 My Stack
 �
 
 �
 ￼
+
+
+
+�
+￼ ￼ ￼
 �
 
-🚀 Things I've Built
+�
+
+🚀 PROJECT LAB
+�
+
+�
+
+�
+
 🤖 AI Study Aid
-An AI-based study assistant project created to experiment with AI-powered learning.
+An AI-powered study assistant project.
+Focus:
+AI • Education • Problem Solving
+�
+
+�
+
 🌐 Personal Portfolio
-A futuristic personal portfolio built while learning web development.
+My personal developer portfolio.
+Built with:
+HTML • CSS • AI-assisted development
+�
+
+�
+
+�
+
+�
+
 📝 Registration Form
-A frontend project built with HTML & CSS.
-🧭 Currently Exploring
-              ┌───────────────┐
-              │    PYTHON     │
-              └───────┬───────┘
-                      ↓
-              ┌───────────────┐
-              │      WEB      │
-              │  DEVELOPMENT  │
-              └───────┬───────┘
-                      ↓
-              ┌───────────────┐
-              │      AI       │
-              └───────┬───────┘
-                      ↓
-              ┌───────────────┐
-              │ CYBERSECURITY │
-              └───────────────┘
-I'm currently building my fundamentals and turning what I learn into practical projects.
-📊 GitHub Activity
+A frontend project created while learning web development.
+Built with:
+HTML • CSS
 �
+
+�
+
+🔮 What's Next?
+More projects are coming.
+Currently exploring:
+Python • AI • Cybersecurity
+�
+
+�
+
+�
+
+🧠 CURRENT MISSION
+�
+
+             ┌──────────────────┐
+             │   LEARN PYTHON   │
+             └────────┬─────────┘
+                      ↓
+             ┌──────────────────┐
+             │ BUILD PROJECTS   │
+             └────────┬─────────┘
+                      ↓
+             ┌──────────────────┐
+             │   EXPLORE AI     │
+             └────────┬─────────┘
+                      ↓
+             ┌──────────────────┐
+             │ EXPLORE CYBER    │
+             └────────┬─────────┘
+                      ↓
+             ┌──────────────────┐
+             │ BUILD SOMETHING  │
+             │     ORIGINAL     │
+             └──────────────────┘
+�
+
+📊 GITHUB ANALYTICS
+�
+￼
+�
+
 
 �
 ￼
 �
+
+�
+
+🐍 CONTRIBUTION MATRIX
+�
 ￼
 �
 
-🌱 My Learning Path
-LEARN
-  ↓
-BUILD
-  ↓
-EXPERIMENT
-  ↓
-UNDERSTAND
-  ↓
-BUILD BETTER
-I don't want to just use technology. I want to understand it and build with it.
-🌐 Connect With Me
-📧 Email: h23663430@gmail.com
-📸 Instagram: @its_hema.kumari8⁠�
-💼 LinkedIn: Let's Connect
-🌐 Portfolio: Visit My Portfolio⁠�
 �
 
-LEARN • BUILD • EVOLVE
-Thanks for visiting my corner of GitHub. 👋
+🌐 CONNECT WITH ME
+�
+￼ 
+�
+￼ 
+�
+￼ 
+
+
+
+📧 h23663430@gmail.com
+�
+
+�
+
+01 — LEARN
+02 — BUILD
+03 — BREAK
+04 — UNDERSTAND
+05 — BUILD BETTER
+�
+
+
+�
+￼
+�
+```
