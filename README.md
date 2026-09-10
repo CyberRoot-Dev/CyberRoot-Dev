@@ -4,19 +4,11 @@
 
 ### `Student • Developer in Progress • AI & Cybersecurity Explorer`
 
-```js
-const hema = {
-  focus: ["Web Development", "Cybersecurity", "AI"],
-  learning: ["Python", "JavaScript"],
-  mindset: "Learn → Build → Experiment"
-};
+<img src="https://komarev.com/ghpvc/?username=Hematrix-Dev&style=for-the-badge&label=PROFILE+VIEWS" />
 
-function buildFuture() {
-  return "keep learning 🚀";
-}
-```
+<br>
 
-### `AI` &nbsp; `CYBERSECURITY` &nbsp; `WEB` &nbsp; `PYTHON` &nbsp; `JAVASCRIPT`
+`AI` &nbsp; `CYBERSECURITY` &nbsp; `WEB` &nbsp; `PYTHON` &nbsp; `JAVASCRIPT`
 
 </div>
 
@@ -25,51 +17,63 @@ function buildFuture() {
 ## 💜 `01 / SYSTEM_PROFILE`
 
 ```js
-const profile = {
+const hema = {
   name: "Hema Kumari",
   status: "Developer in Progress",
-  interests: [
+  location: "India",
+
+  focus: [
     "Artificial Intelligence",
     "Cybersecurity",
-    "Web Development",
-    "Programming"
+    "Web Development"
+  ],
+
+  learning: [
+    "Python",
+    "JavaScript"
   ]
 };
-```
 
-> Building my skills one project at a time.
-
----
-
-## 🪐 `02 / ABOUT_ME`
-
-Hi! I'm **Hema** 👋
-
-I'm a 12th graduate student and JEE aspirant who is also exploring
-the world of technology.
-
-I enjoy learning new tools, experimenting with AI,
-building websites and turning random ideas into projects.
-
-```js
-let currentPhase = "LEARNING";
-
-while (currentPhase === "LEARNING") {
-  learn();
-  build();
-  experiment();
-  improve();
+function buildFuture() {
+  return "Learn → Build → Experiment → Improve 🚀";
 }
 ```
 
-**Long-term →** Become a strong technology builder and
-create something of my own.
+---
+
+## 🪐`ABOUT_ME`
+
+Hi! I'm **Hema** 👋
+
+I'm a 12th graduate student and JEE aspirant who is also
+exploring the world of technology.
+
+I enjoy learning new technologies, experimenting
+with AI tools, building websites and turning ideas
+into practical projects.
+
+```js
+const mindset = {
+  curiosity: true,
+  consistency: "in progress",
+  creativity: "always on"
+};
+
+if (curiosity) {
+  learn();
+  build();
+  experiment();
+}
+```
+
+**Long-term goal →** Become a strong technology
+builder and create something of my own.
 
 ---
 
-## ⚡ `03 / TECH_STACK`
+## ⚡ `TECH_STACK`
 
-### 🌐 Web
+### 🌐 Web Development
 
 `HTML` `CSS` `JavaScript`
 
@@ -87,11 +91,11 @@ create something of my own.
 
 ---
 
-## 🚀 `04 / PROJECT_LAB`
+## 🚀 `PROJECT_LAB`
 
 ### 🤖 AI Study Aid
 
-An AI-based study assistant project created to experiment
+An AI-based study assistant created to experiment
 with AI-powered learning.
 
 `AI` `Education` `Problem Solving`
@@ -100,22 +104,21 @@ with AI-powered learning.
 
 ### 🌐 Personal Portfolio
 
-A futuristic personal portfolio created while learning
-and experimenting with web development.
+A personal portfolio created while learning and
+experimenting with web development.
 
 `HTML` `CSS` `AI-assisted Development`
 
 ---
 
-
-## 🧠 `05 / LEARNING_ENGINE`
+## 🧠 `LEARNING_ENGINE`
 
 ```js
 const learning = {
   Python: "███████░░░░░░░",
   JavaScript: "████░░░░░░░░░░░",
-  WebDev: "████████░░░░░░░",
-  AI: "████░░░░░░░░░░░",
+  WebDevelopment: "████████░░░░░░░",
+  ArtificialIntelligence: "████░░░░░░░░░░░",
   Cybersecurity: "███░░░░░░░░░░░░"
 };
 
@@ -124,81 +127,81 @@ function improve(skill) {
 }
 ```
 
-> Progress > perfection.
+> These represent my current learning focus, not my skill level.
 
 ---
 
+## 💻`DEVELOPER_MODE`
 
-## 🌌 `07 / MY_WORKFLOW`
+```js
+function developerMode(problem) {
+
+  while (problem) {
+
+    analyze(problem);
+    learn();
+    experiment();
+    debug();
+
+    problem = improve(problem);
+  }
+
+  return "Problem solved. Next challenge → 🚀";
+}
+```
+
+---
+
+## 🌌`MY_WORKFLOW`
 
 ```text
-        ┌──────────────┐
-        │    IDEATE    │
-        └──────┬───────┘
+       ┌───────────────┐
+       │    IDEATE     │
+       └───────┬───────┘
                ↓
-        ┌──────────────┐
-        │     LEARN    │
-        └──────┬───────┘
+       ┌───────────────┐
+       │     LEARN     │
+       └───────┬───────┘
                ↓
-        ┌──────────────┐
-        │     BUILD    │
-        └──────┬───────┘
+       ┌───────────────┐
+       │     BUILD     │
+       └───────┬───────┘
                ↓
-        ┌──────────────┐
-        │   EXPERIMENT │
-        └──────┬───────┘
+       ┌───────────────┐
+       │  EXPERIMENT   │
+       └───────┬───────┘
                ↓
-        ┌──────────────┐
-        │    DEBUG     │
-        └──────┬───────┘
+       ┌───────────────┐
+       │     DEBUG     │
+       └───────┬───────┘
                ↓
-        ┌──────────────┐
-        │    IMPROVE   │
-        └──────────────┘
+       ┌───────────────┐
+       │    IMPROVE    │
+       └───────────────┘
 ```
 
 ---
 
 
-## 📊 `09 / GITHUB_STATS`
-
-<div align="center">
-
-`CODE` • `BUILD` • `COMMIT` • `REPEAT`
-
-<br>
-
-**Repositories → Growing**
-
-**Projects → Building**
-
-**Contributions → In Progress**
-
-**Learning → Continuous**
-
-</div>
-
----
-
-## 🌐 `10 / CONNECT`
+## 🌐 `CONNECT`
 
 <div align="center">
 
 ### 📸 Instagram
 
-**its_hema.kumari8**
-
-### 💼 LinkedIn
-
-**https://www.linkedin.com/in/hemakumari8**
+[its_hema.kumari8](https://www.instagram.com/its_hema.kumari8)
 
 ### 🌍 Portfolio
 
-**cyberroot-dev.github.io/My-portfolio-/**
+[My portfolio](https://cyberroot-dev.github.io/My-portfolio-/)
 
 ### 📧 Email
 
-**h23663430@gmail.com**
+[Contact me](mailto:h23663430@gmail.com)
+
+### 💼 LinkedIn
+
+[hemakumari8](https://www.linkedin.com/in/hemakumari8)
 
 </div>
 
@@ -210,14 +213,15 @@ function improve(skill) {
 const future = {
   learn: true,
   build: true,
-  create: true
+  create: true,
+  giveUp: false
 };
 
 console.log("HEMA.OS is evolving... 🚀");
 ```
 
-### `LEARN → BUILD → EVOLVE`
+### 💜 `LEARN → BUILD → EVOLVE`
 
-**Thanks for visiting Hema.OS 💜**
+**Thanks for visiting HEMA.OS 👋**
 
 </div>
