@@ -1,77 +1,98 @@
 <div align="center">
 
-# HEMA.OS
+# 💜 HEMA.OS
 
 ### `Student • Developer in Progress • AI & Cybersecurity Explorer`
 
-`AI` · `CYBERSECURITY` · `WEB DEVELOPMENT` · `PROGRAMMING`
+```js
+const hema = {
+  focus: ["Web Development", "Cybersecurity", "AI"],
+  learning: ["Python", "JavaScript"],
+  mindset: "Learn → Build → Experiment"
+};
+
+function buildFuture() {
+  return "keep learning 🚀";
+}
+```
+
+### `AI` &nbsp; `CYBERSECURITY` &nbsp; `WEB` &nbsp; `PYTHON` &nbsp; `JAVASCRIPT`
 
 </div>
 
 ---
 
-## `01 / SYSTEM PROFILE`
+## 💜 `01 / SYSTEM_PROFILE`
 
-```text
-┌──────────────────────────────────────────────────────┐
-│                    HEMA.OS                           │
-├──────────────────────────────────────────────────────┤
-│                                                      │
-│  NAME       : Hema Kumari                           │
-│  STATUS     : Developer in Progress                 │
-│  FOCUS      : AI • Cybersecurity • Web Development  │
-│  LOCATION   : India                                 │
-│                                                      │
-└──────────────────────────────────────────────────────┘
+```js
+const profile = {
+  name: "Hema Kumari",
+  status: "Developer in Progress",
+  interests: [
+    "Artificial Intelligence",
+    "Cybersecurity",
+    "Web Development",
+    "Programming"
+  ]
+};
 ```
 
----
-
-## `02 / ABOUT_ME`
-
-I'm Hema, a 12th graduate and JEE aspirant.
-
-Currently, I'm focused on my academic goals while
-exploring technology and building practical skills.
-
-I'm interested in:
-
-- Artificial Intelligence
-- Cybersecurity
-- Web Development
-- Programming
-- AI-assisted development
-
-I enjoy experimenting with technology and turning
-ideas into small practical projects.
-
-**Long-term goal:** become a strong technology builder
-and create something of my own.
+> Building my skills one project at a time.
 
 ---
 
-## `03 / TOOLBOX`
+## 🪐 `02 / ABOUT_ME`
 
-### Languages & Web
+Hi! I'm **Hema** 👋
 
-`HTML` `CSS` `JavaScript` `Python`
+I'm a 12th graduate student and JEE aspirant who is also exploring
+the world of technology.
 
-### Tools
+I enjoy learning new tools, experimenting with AI,
+building websites and turning random ideas into projects.
+
+```js
+let currentPhase = "LEARNING";
+
+while (currentPhase === "LEARNING") {
+  learn();
+  build();
+  experiment();
+  improve();
+}
+```
+
+**Long-term →** Become a strong technology builder and
+create something of my own.
+
+---
+
+## ⚡ `03 / TECH_STACK`
+
+### 🌐 Web
+
+`HTML` `CSS` `JavaScript`
+
+### 🐍 Programming
+
+`Python`
+
+### 🛠️ Tools
 
 `Git` `GitHub` `VS Code`
 
-### AI
+### 🤖 Exploring
 
-`AI Tools` `AI-assisted Development` `Prompting`
+`AI Tools` `AI-assisted Development` `Cybersecurity`
 
 ---
 
-## `04 / PROJECT LAB`
+## 🚀 `04 / PROJECT_LAB`
 
 ### 🤖 AI Study Aid
 
-An AI-based study assistant project created to
-experiment with AI-powered learning.
+An AI-based study assistant project created to experiment
+with AI-powered learning.
 
 `AI` `Education` `Problem Solving`
 
@@ -79,125 +100,124 @@ experiment with AI-powered learning.
 
 ### 🌐 Personal Portfolio
 
-A personal portfolio created while learning and
-experimenting with web development.
+A futuristic personal portfolio created while learning
+and experimenting with web development.
 
 `HTML` `CSS` `AI-assisted Development`
 
 ---
 
-### 📝 Registration Form
 
-A frontend project built while practicing the
-fundamentals of web development.
+## 🧠 `05 / LEARNING_ENGINE`
 
-`HTML` `CSS`
+```js
+const learning = {
+  Python: "███████░░░░░░░",
+  JavaScript: "████░░░░░░░░░░░",
+  WebDev: "████████░░░░░░░",
+  AI: "████░░░░░░░░░░░",
+  Cybersecurity: "███░░░░░░░░░░░░"
+};
 
----
-
-## `05 / CURRENTLY_LEARNING`
-
-```text
-PYTHON
-███████░░░░░░░░░░░
-
-JAVASCRIPT
-████░░░░░░░░░░░░░░
-
-WEB DEVELOPMENT
-████████░░░░░░░░░░
-
-ARTIFICIAL INTELLIGENCE
-████░░░░░░░░░░░░░░
-
-CYBERSECURITY
-███░░░░░░░░░░░░░░░
+function improve(skill) {
+  return `${skill} + practice = progress`;
+}
 ```
 
-> These bars represent my current focus, not my skill level.
+> Progress > perfection.
 
 ---
 
-## `06 / MY WORKFLOW`
+
+## 🌌 `07 / MY_WORKFLOW`
 
 ```text
-┌─────────────┐
-│    LEARN    │
-└──────┬──────┘
-       ↓
-┌─────────────┐
-│    BUILD    │
-└──────┬──────┘
-       ↓
-┌─────────────┐
-│ EXPERIMENT  │
-└──────┬──────┘
-       ↓
-┌─────────────┐
-│  UNDERSTAND │
-└──────┬──────┘
-       ↓
-┌─────────────┐
-│   IMPROVE   │
-└─────────────┘
+        ┌──────────────┐
+        │    IDEATE    │
+        └──────┬───────┘
+               ↓
+        ┌──────────────┐
+        │     LEARN    │
+        └──────┬───────┘
+               ↓
+        ┌──────────────┐
+        │     BUILD    │
+        └──────┬───────┘
+               ↓
+        ┌──────────────┐
+        │   EXPERIMENT │
+        └──────┬───────┘
+               ↓
+        ┌──────────────┐
+        │    DEBUG     │
+        └──────┬───────┘
+               ↓
+        ┌──────────────┐
+        │    IMPROVE   │
+        └──────────────┘
 ```
 
 ---
 
-## `07 / GITHUB ACTIVITY`
 
-```text
-Repositories     → Building
-Projects         → Growing
-Contributions    → In Progress
-Learning         → Continuous
-```
+## 📊 `09 / GITHUB_STATS`
 
-> Every project is part of the learning process.
+<div align="center">
 
----
+`CODE` • `BUILD` • `COMMIT` • `REPEAT`
 
-## `08 / CURRENT MISSION`
+<br>
 
-```text
-[01] Strengthen programming fundamentals
-[02] Learn Python
-[03] Improve JavaScript
-[04] Explore AI
-[05] Understand cybersecurity
-[06] Build useful projects
-```
+**Repositories → Growing**
+
+**Projects → Building**
+
+**Contributions → In Progress**
+
+**Learning → Continuous**
+
+</div>
 
 ---
 
-## `09 / CONNECT`
+## 🌐 `10 / CONNECT`
 
-### Instagram
+<div align="center">
+
+### 📸 Instagram
+
 **its_hema.kumari8**
 
-### Portfolio
-**https://cyberroot-dev.github.io/My-portfolio-/**
+### 💼 LinkedIn
 
-### Email
+**https://www.linkedin.com/in/hemakumari8**
+
+### 🌍 Portfolio
+
+**cyberroot-dev.github.io/My-portfolio-/**
+
+### 📧 Email
+
 **h23663430@gmail.com**
 
-### LinkedIn
-**Coming soon**
+</div>
 
 ---
 
 <div align="center">
 
-```text
-┌─────────────────────────────────────────┐
-│                                         │
-│       LEARN  →  BUILD  →  EVOLVE       │
-│                                         │
-│             HEMA.OS / END               │
-│                                         │
-└─────────────────────────────────────────┘
+```js
+const future = {
+  learn: true,
+  build: true,
+  create: true
+};
+
+console.log("HEMA.OS is evolving... 🚀");
 ```
 
-### Thanks for visiting my GitHub 👋
+### `LEARN → BUILD → EVOLVE`
+
+**Thanks for visiting Hema.OS 💜**
 
 </div>
