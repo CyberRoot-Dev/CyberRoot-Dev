@@ -8,7 +8,7 @@
 
 <br>
 
-`AI` &nbsp `WEB` &nbsp; `PYTHON` &nbsp; `JAVASCRIPT`
+`AI` &nbsp; `WEB` &nbsp; `PYTHON` &nbsp; `JAVASCRIPT`
 
 </div>
 
