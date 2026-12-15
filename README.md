@@ -2,19 +2,19 @@
 
 # 💜 HEMA.OS
 
-### `Student • Developer in Progress • AI & Cybersecurity Explorer`
+### `Student • Developer in Progress • AI`
 
-<img src="https://komarev.com/ghpvc/?username=Hematrix-Dev&style=for-the-badge&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=CyberRoot-Dev&style=for-the-badge&label=PROFILE+VIEWS" />
 
 <br>
 
-`AI` &nbsp; `CYBERSECURITY` &nbsp; `WEB` &nbsp; `PYTHON` &nbsp; `JAVASCRIPT`
+`AI` &nbsp `WEB` &nbsp; `PYTHON` &nbsp; `JAVASCRIPT`
 
 </div>
 
 ---
 
-## 💜 `01 / SYSTEM_PROFILE`
+## 💜 `SYSTEM_PROFILE`
 
 ```js
 const hema = {
@@ -24,7 +24,6 @@ const hema = {
 
   focus: [
     "Artificial Intelligence",
-    "Cybersecurity",
     "Web Development"
   ],
 
@@ -87,7 +86,7 @@ builder and create something of my own.
 
 ### 🤖 Exploring
 
-`AI Tools` `AI-assisted Development` `Cybersecurity`
+`AI Tools` `AI-assisted Development`
 
 ---
 
@@ -118,8 +117,7 @@ const learning = {
   Python: "███████░░░░░░░",
   JavaScript: "████░░░░░░░░░░░",
   WebDevelopment: "████████░░░░░░░",
-  ArtificialIntelligence: "████░░░░░░░░░░░",
-  Cybersecurity: "███░░░░░░░░░░░░"
+  ArtificialIntelligence: "████░░░░░░░░░░░"
 };
 
 function improve(skill) {
@@ -186,10 +184,6 @@ function developerMode(problem) {
 ## 🌐 `CONNECT`
 
 <div align="center">
-
-### 📸 Instagram
-
-[its_hema.kumari8](https://www.instagram.com/its_hema.kumari8)
 
 ### 🌍 Portfolio
 
