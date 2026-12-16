@@ -185,10 +185,6 @@ function developerMode(problem) {
 
 <div align="center">
 
-### 🌍 Portfolio
-
-[My portfolio](https://github.com/CyberRoot-Dev/My-portfolio-.git)
-
 ### 📧 Email
 
 [Contact me](mailto:h23663430@gmail.com)
